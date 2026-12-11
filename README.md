@@ -11,6 +11,12 @@ data, fixtures, paid scraping APIs, or synthetic results.**
 > Status: demo-ready MVP. It works end-to-end on real Booking.com data but is **not**
 > a production-grade, datacenter-scale scraper (see [Limitations](#limitations)).
 
+## Screenshots
+
+**A live search for Dhaka (table view of the JSON output)**
+
+![A live search for Dhaka (table view of the JSON output)](docs/screenshots/search.jpg)
+
 ## What it does
 
 1. Resolves the destination you type (e.g. `Bogota`) against Booking.com's own live
